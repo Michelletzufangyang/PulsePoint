@@ -49,7 +49,7 @@ The mouse was carefully opened so the original circuit board and internal compon
 
 The Arduino MKR WiFi 1010 was placed inside the mouse case. The Arduino cable was tied together with the original mouse cable so that the prototype remained connected to the computer while the additional wiring stayed organised.
 
-![Arduino installed inside the mouse](assets/arduino-inside.jpg)
+![Arduino installed inside the mouse](assets/Arduino%20installed%20inside%20the%20mouse.jpg)
 
 ### 3. Shortening and insulating the sensor cable
 
@@ -59,7 +59,7 @@ The pulse-sensor cable was shortened to reduce excess wiring inside the mouse. T
 
 The pulse sensor was attached to the left-click area of the mouse. Tape was used to hold the sensor in position, and glue was used to help secure the sensor to the mouse shell. This allows the user's finger to rest over the sensor while using the mouse.
 
-![Pulse sensor positioned on the mouse](assets/sensor-position.jpg)
+![Pulse sensor positioned on the mouse](assets/Pulse%20sensor%20positioned%20on%20the%20mouse.jpg)
 
 ### 5. Closing the mouse
 
@@ -72,11 +72,11 @@ The computer interface was written in Python. It contains two main visual states
 - **Normal state:** a small floating widget shows the current pulse reading in BPM.
 - **Warning state:** a large red screen appears when the value is outside the programmed range.
 
-![Normal pulse-reading interface](assets/normal-test.jpg)
+![Normal pulse-reading interface](Normal%20pulse-reading%20interface.png)
 
 The normal interface provides continuous feedback without interrupting the user's work. The widget also indicates when there is no signal, which helps identify when the finger is not positioned correctly on the sensor.
 
-![PulsePoint warning interface](assets/warning-test.jpg)
+![PulsePoint warning interface](PulsePoint%20warning%20interface.jpg)
 
 The warning screen displays the measured BPM and asks the user to stop and rest. It also advises the user to call **999** if they experience serious symptoms such as chest pain, dizziness, fainting, or shortness of breath.
 
@@ -89,8 +89,6 @@ The prototype demonstrated the complete interaction between the body, the mouse,
 ```text
 User's finger → pulse sensor → Arduino → Python → on-screen feedback
 ```
-
-![PulsePoint in use](assets/in-use.jpg)
 
 ## Design intention
 
