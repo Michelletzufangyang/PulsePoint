@@ -72,11 +72,11 @@ The computer interface was written in Python. It contains two main visual states
 - **Normal state:** a small floating widget shows the current pulse reading in BPM.
 - **Warning state:** a large red screen appears when the value is outside the programmed range.
 
-![Normal pulse-reading interface](Normal%20pulse-reading%20interface.png)
+![Normal pulse-reading interface](assets/Normal%20pulse-reading%20interface.png)
 
 The normal interface provides continuous feedback without interrupting the user's work. The widget also indicates when there is no signal, which helps identify when the finger is not positioned correctly on the sensor.
 
-![PulsePoint warning interface](PulsePoint%20warning%20interface.jpg)
+![PulsePoint warning interface](assets/PulsePoint%20warning%20interface.png)
 
 The warning screen displays the measured BPM and asks the user to stop and rest. It also advises the user to call **999** if they experience serious symptoms such as chest pain, dizziness, fainting, or shortness of breath.
 
