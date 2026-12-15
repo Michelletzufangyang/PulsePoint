@@ -2,7 +2,7 @@
 
 ### A pulse-monitoring mouse for people who spend long periods working at a computer
 
-![PulsePoint prototype](assets/PulsePoint prototype.jpg)
+![PulsePoint prototype](assets/PulsePoint%20prototype.jpg)
 
 
 ## Project overview
