@@ -55,6 +55,8 @@ The Arduino MKR WiFi 1010 was placed inside the mouse case. The Arduino cable wa
 
 The pulse-sensor cable was shortened to reduce excess wiring inside the mouse. The wires were soldered together and covered with heat-shrink tubing to insulate the joints and reduce the risk of accidental short circuits.
 
+![Shortening and insulating the sensor cable](assets/Shortening%20and%20insulating%20the%20sensor%20cable.jpg)
+
 ### 4. Positioning the sensor
 
 The pulse sensor was attached to the left-click area of the mouse. Tape was used to hold the sensor in position, and glue was used to help secure the sensor to the mouse shell. This allows the user's finger to rest over the sensor while using the mouse.
