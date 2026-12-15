@@ -39,7 +39,7 @@ Warning screen when the reading is outside the set range
 
 The prototype was built by modifying a wired computer mouse.
 
-![Mouse opened during construction](assets/Mouse opened during construction.jpg)
+![Mouse opened during construction](assets/Mouse%20opened%20during%20construction.jpg)
 
 ### 1. Opening the mouse
 
