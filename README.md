@@ -2,7 +2,7 @@
 
 ### A pulse-monitoring mouse for people who spend long periods working at a computer
 
-![PulsePoint prototype](assets/pulsepoint-mouse.jpg)
+![PulsePoint prototype](assets/PulsePoint prototype.jpg)
 
 ## Project overview
 
@@ -38,7 +38,7 @@ Warning screen when the reading is outside the set range
 
 The prototype was built by modifying a wired computer mouse.
 
-![Mouse opened during construction](assets/mouse-open.jpg)
+![Mouse opened during construction](assets/Mouse opened during construction.jpg)
 
 ### 1. Opening the mouse
 
