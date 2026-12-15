@@ -4,6 +4,7 @@
 
 ![PulsePoint prototype](assets/PulsePoint prototype.jpg)
 
+
 ## Project overview
 
 More and more people spend much of their daily lives working, studying, gaming, and communicating through a computer. Long periods of intense work can make it easy to ignore physical warning signs, especially when someone is focused on the screen.
