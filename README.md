@@ -126,7 +126,15 @@ The warning message should not be treated as a diagnosis. Anyone experiencing se
 - Electrical tape and glue
 - Computer running Python
 
-## Project title
+## Circuit Diagram
+
+![Circuit Diagram](assets/Circuit%20Diagram.png)
+
+| Pulse sensor | Arduino MKR WiFi 1010 |
+|--------------|-----------------------|
+| VCC          | 3.3 V (VCC pin)       |
+| GND          | GND                   |
+| Signal       | A0                    |
 
 **PulsePoint — Making the computer mouse a point of contact between digital work and physical wellbeing.**
 
