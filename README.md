@@ -138,3 +138,30 @@ The warning message should not be treated as a diagnosis. Anyone experiencing se
 
 **PulsePoint — Making the computer mouse a point of contact between digital work and physical wellbeing.**
 
+## Power Consumption and Battery Feasibility
+
+PulsePoint is powered through the computer’s USB connection, which supplies power to the Arduino MKR WiFi 1010 and transfers sensor data to the computer. No battery is used in the current prototype.
+
+The pulse sensor was measured with a multimeter while operating at 3.3 V. It drew approximately **2.2 mA**. Using Ohm’s law:
+
+$$
+V = IR
+$$
+
+$$
+3.3V = 0.0022A \times 1500\Omega
+$$
+
+The sensor’s power consumption was calculated using:
+
+$$
+P = IV
+$$
+
+$$
+P = 0.0022A \times 3.3V = 0.00726W
+$$
+
+Therefore, the pulse sensor consumes approximately **7.3 mW**. This measurement applies only to the sensor and excludes the Arduino, mouse electronics and indicator LEDs.
+
+Although a battery-powered version could be developed, the battery would require additional internal space and increase the mouse’s size and weight. This could reduce user comfort and compromise the compact form of the prototype.
